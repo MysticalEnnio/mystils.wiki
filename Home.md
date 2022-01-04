@@ -24,4 +24,4 @@ All avaible Options:
 | --- | --- |
 | `cVI`  | logs if the installation is valid |
 | `jQ`  | adds jQuery  |
-| `jQEasie` | adds the jQuery extension [easie](https://jaukia.github.io/easie/)
+| `jQEasie` | adds the jQuery extension [easie](https://jaukia.github.io/easie/) |
