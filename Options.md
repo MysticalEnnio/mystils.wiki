@@ -5,7 +5,7 @@ e.g.
 All avaible Options:
 | Option  | Explenation |
 | --- | --- |
-| <h5>`cVI`</h5> | Logs if the installation is valid |
+| <h5 style="margin: auto">`cVI`</h5> | Logs if the installation is valid |
 | `prototype` | If turned on only add prototype functions to all objecttypes declared in the extra attribute data-prototype. e.g. <br> `<script src="js/mystils.js" data-opt="prototype" data-prototype="Array String"></script>` |
 | `jQuery` | Adds jQuery  |
 | `jQEasie` | Adds the jQuery extension [easie](https://jaukia.github.io/easie/) |
