@@ -23,6 +23,6 @@ All avaible Options:
 | Option  | Explenation |
 | --- | --- |
 | `cVI`  | logs if the installation is valid |
-| `prototype` | if turned on only add prototype functions to all objecttypes declared in the extra attribute data-prototype. <br> e.g. <script src="js/mystils.js" data-opt="prototype" data-prototype="Array String"></script> |
+| `prototype` | if turned on only add prototype functions to all objecttypes declared in the extra attribute data-prototype. e.g. `<script src="js/mystils.js" data-opt="prototype" data-prototype="Array String"></script>` |
 | `jQuery`  | adds jQuery  |
 | `jQEasie` | adds the jQuery extension [easie](https://jaukia.github.io/easie/) |
