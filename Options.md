@@ -10,4 +10,4 @@ All avaible Options:
 | <h5 align="center">`jQuery`</h5> | Adds jQuery  |
 | <h5 align="center">`jQEasie`</h5> | Adds the jQuery extension [easie](https://jaukia.github.io/easie/) |
 
-### Prototype
+###### Prototype
