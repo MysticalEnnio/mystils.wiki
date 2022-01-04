@@ -1,5 +1,3 @@
-# Installation
-
 To install mystils you need to add a new script tag to your html code linking to your mystils file.
 
 Additionally you can add the attribute data-opt which is for configuring your installation of mystils.
