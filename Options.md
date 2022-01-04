@@ -1,5 +1,5 @@
 You can add new Options put them in the data-opt attribute with a space between them.
-e.g.
+e.g. <br>
 `<script src="js/mystils.js" data-opt="cVI jQ"></script>`
 
 All avaible Options:
