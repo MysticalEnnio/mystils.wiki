@@ -11,3 +11,5 @@ It should look like this:
 To verify your install you can add the option cVI(checkValidInstallation):
 
 `<script src="js/mystils.js" data-opt="cVI"></script>`
+
+Now you can start customizing your installation by adding 
