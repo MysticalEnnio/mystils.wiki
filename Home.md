@@ -18,3 +18,10 @@ To verify your install you can add the option cVI(checkValidInstallation):
 You can add new Options put them in the data-opt attribute with a space between them.
 e.g.:
 `<script src="js/mystils.js" data-opt="cVI jQ"></script>`
+
+All avaible Options:
+| Option  | Explenation |
+| --- | --- |
+| `cVI`  | logs if the installation is valid |
+| `jQ`  | adds jQuery  |
+| `jQEasie` | adds the jQuery extension [easie](https://jaukia.github.io/easie/)
