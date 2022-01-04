@@ -16,12 +16,14 @@ To verify your install you can add the option cVI(checkValidInstallation):
 # Options
 
 You can add new Options put them in the data-opt attribute with a space between them.
-e.g.:
+e.g.
 `<script src="js/mystils.js" data-opt="cVI jQ"></script>`
 
 All avaible Options:
 | Option  | Explenation |
 | --- | --- |
 | `cVI`  | logs if the installation is valid |
-| `jQ`  | adds jQuery  |
+| `prototype` | if turned on only add prototype functions to all objecttypes declared in the extra attribute data-prototype.
+                e.g. <script src="js/mystils.js" data-opt="prototype" data-prototype="Array String"></script> |
+| `jQuery`  | adds jQuery  |
 | `jQEasie` | adds the jQuery extension [easie](https://jaukia.github.io/easie/) |
