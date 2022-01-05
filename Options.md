@@ -13,7 +13,7 @@ All avaible Options:
 <!-- | <h5 align="center">``</h5> |  | -->
 
 ### Standard css
-´´´
+´´´css
 * {
   margin: 0;
   padding: 0;
