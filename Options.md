@@ -12,7 +12,7 @@ All avaible Options:
 | <h5 align="center">`css`</h5> | Adds [standard css]() |
 <!-- | <h5 align="center">``</h5> |  | -->
 
-<h3 title="foo" id="foo">Standard css<h3>:
+<h3 title="foo" id="foo">Standard css<h3>:<br>
 ´´´css
 * {
   margin: 0;
