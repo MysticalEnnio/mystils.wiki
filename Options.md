@@ -12,4 +12,4 @@ All avaible Options:
 | <h5 align="center">`css`</h5> | Adds [standard css]() |
 <!-- | <h5 align="center">``</h5> |  | -->
 
-###### <h2>Standard css</h2>
+###### **Standard css**
