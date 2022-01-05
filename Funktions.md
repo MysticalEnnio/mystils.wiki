@@ -1,5 +1,5 @@
 To use a function of mystils in your code you need to give them the right arguments.
-In the prototype is value and then the expected type in brackets. 
+In the prototype is value and then the expected type in brackets. <br>
 e.g. `functionName(argument1(type of argument 1), argument2(type of argument 2))`
 
 ## Mystils
