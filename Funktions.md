@@ -16,8 +16,8 @@ e.g. `functionName(argument1(type of argument 1), argument2(type of argument 2))
 ### Util
 | Function | Explenation |
 | --- | --- |
-| <h5 align="center">`addCss`</h5> | Applies given style to document. Input css needs to be written in gravis(` `` `) |
-| <h5 align="center">`addJs`</h5> |  |
+| <h5 align="center">`addCss`</h5> | Applies given style to document. Input css needs to be written in gravis ` `` ` <br>**Prototype with 1 argument**: addCss(css(string(gravis))) <br>**Prototype with 2 arguments**: addCss(css(string(gravis)), arguments(object( e.g. {"name": "value"} ))) |
+| <h5 align="center">`addJs`</h5> | The same as addCss except that javascript is added |
 | <h5 align="center">``</h5> |  |
 
 ## Prototype
