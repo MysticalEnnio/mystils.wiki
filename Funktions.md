@@ -1,4 +1,4 @@
-# Mystils
+## Mystils
 
 ### Math
 | Function | Explenation |
@@ -9,4 +9,4 @@
 | <h5 align="center">``</h5> |  |
 
 
-# Prototype
+## Prototype
