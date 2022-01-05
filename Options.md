@@ -8,4 +8,6 @@ All avaible Options:
 | <h5 align="center">`cVI`</h5> | Logs if the installation is valid |
 | <h5 align="center">`prototype`</h5> | If turned on only add prototype functions to all objecttypes declared in the extra attribute data-prototype. e.g. <br> `<script src="js/mystils.js" data-opt="prototype" data-prototype="Array String"></script>` <br>Avaible prototype options are: `String`, `Array`, `Object`, `Number` |
 | <h5 align="center">`jQuery`</h5> | Adds jQuery  |
-| <h5 align="center">`jQEasie`</h5> | Adds the jQuery extension [easie](https://jaukia.github.io/easie/) |
+| <h5 align="center">`jQEasie`</h5> | Adds the jQuery extension [easie](https://jaukia.github.io/easie/)(only if `jQuery` option added) |
+| <h5 align="center">``</h5> |  <br>**Prototype**: ``  |
+<!-- | <h5 align="center">``</h5> |  <br>**Prototype**: ``  | -->
