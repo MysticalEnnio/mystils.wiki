@@ -11,3 +11,5 @@ All avaible Options:
 | <h5 align="center">`jQEasie`</h5> | Adds the jQuery extension [easie](https://jaukia.github.io/easie/)(only if `jQuery` option added) |
 | <h5 align="center">`css`</h5> | Adds [standard css]() |
 <!-- | <h5 align="center">``</h5> |  | -->
+
+###### <h2>Standard css</h2>
