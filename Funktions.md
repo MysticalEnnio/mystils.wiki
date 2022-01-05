@@ -16,7 +16,7 @@ e.g. `functionName(argument1(type of argument 1), argument2(type of argument 2))
 ### Util
 | Function | Explenation |
 | --- | --- |
-| <h5 align="center">`addCss`</h5> | Applies given style to document. Input css needs to be written in gravis(````````) |
+| <h5 align="center">`addCss`</h5> | Applies given style to document. Input css needs to be written in gravis(` `` `) |
 | <h5 align="center">`addJs`</h5> |  |
 | <h5 align="center">``</h5> |  |
 
