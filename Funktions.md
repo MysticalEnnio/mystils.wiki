@@ -11,13 +11,13 @@ e.g. `functionName(argument1(type of argument 1), argument2(type of argument 2))
 | <h5 align="center">`isNumeric`</h5> | Checks if a input is numeric <br>**Prototype**: `isNumeric(number(string) / numbers(array) / number(number))` |
 | <h5 align="center">`rand`</h5> | Returns a random number based on the input <br>**Prototype with 1 argument**: `rand(max(number))` <br>**Prototype with w arguments**: `rand(max(number), min(number))` <br>**Prototype with 3 arguments**: `rand(max(number), min(number), precision(number))` |
 | <h5 align="center">`getPrc`</h5> | Returns the precision of a given number <br>**Prototype**: `getPrc(number(number))`|
-| <h5 align="center">``</h5> |  |
+[//]: # | <h5 align="center">``</h5> |  <br>**Prototype**: `` | 
 
 ### Util
 | Function | Explenation |
 | --- | --- |
-| <h5 align="center">`addCss`</h5> | Applies given style to document. Input css needs to be written in gravis ` `` ` <br>**Prototype with 1 argument**: addCss(css(string(gravis))) <br>**Prototype with 2 arguments**: addCss(css(string(gravis)), arguments(object( e.g. {"name": "value"} ))) |
+| <h5 align="center">`addCss`</h5> | Applies given style to document. Input css needs to be written in gravis ` `` ` <br>**Prototype with 1 argument**: `addCss(css(string(gravis)))` <br>**Prototype with 2 arguments**: `addCss(css(string(gravis)), arguments(object( e.g. {"name": "value"} )))` |
 | <h5 align="center">`addJs`</h5> | The same as addCss except that javascript is added |
-| <h5 align="center">``</h5> |  |
+[//]: # | <h5 align="center">``</h5> |  <br>**Prototype**: `` |
 
 ## Prototype
