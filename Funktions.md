@@ -9,7 +9,7 @@ e.g. `functionName(argument1(type of argument 1), argument2(type of argument 2))
 | --- | --- |
 | <h5 align="center">`addNumbers`</h5> | Adds all numbers in an array together <br>**Prototype**: `addNumbers(numbers(array))` |
 | <h5 align="center">`isNumeric`</h5> | Checks if a input is numeric <br>**Prototype**: `isNumeric(number(string) / numbers(array) / number(number))` |
-| <h5 align="center">`rand`</h5> | Returns a random number based on the input <br>**Prototype with 1 argument**: `rand(max(number))` <br>**Prototype with 2 arguments**: `rand(max(number), min(number))` <br>**Prototype with 3 arguments**: `rand(max(number), min(number), precision(number))` |
+| <h5 align="center">`rand`</h5> | Returns a random number based on the input <br>**Prototype with 1 argument**: `rand(max(number))` <br>**Prototype with 2 arguments**: `rand(min(number), max(number))` <br>**Prototype with 3 arguments**: `rand(min(number), max(number), precision(number))` |
 | <h5 align="center">`getPrc`</h5> | Returns the precision of a given number <br>**Prototype**: `getPrc(number(number))`|
 | <h5 align="center">`numBtwn`</h5> | Returns the number between to given numbers <br>**Prototype**: `numBtwn(number1(number), number2(number))` |
 | <h5 align="center">`binSearch`</h5> | Returns the index of a given number in an array <br>**Prototype**: `binSearch(numbers(array), toSearch(number))` |
